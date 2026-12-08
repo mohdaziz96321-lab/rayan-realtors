@@ -1,0 +1,1406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rayan Realtors | Nissa SEZ Town</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #061a35;
+    color: white;
+    padding-bottom: 85px;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+:root {
+    --navy: #061a35;
+    --navy2: #0c2a50;
+    --gold: #f5bd51;
+    --white: #ffffff;
+}
+
+/* HEADER */
+header {
+    background: var(--navy);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #294363;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    font-size: 36px;
+    color: var(--gold);
+}
+
+.logo h2 {
+    font-size: 20px;
+}
+
+.logo h2 span {
+    color: var(--gold);
+}
+
+.logo small {
+    color: #c7d1df;
+    font-size: 10px;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.user-icon-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1.5px solid var(--gold);
+    background: #0c2a50;
+    color: var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.user-icon-btn:hover {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.menu {
+    font-size: 26px;
+    color: var(--gold);
+    cursor: pointer;
+}
+
+/* INSTAGRAM STYLE STORIES BAR */
+.stories-bar {
+    background: #041429;
+    padding: 14px 5%;
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    border-bottom: 1px solid #1d3554;
+    scrollbar-width: none;
+}
+
+.stories-bar::-webkit-scrollbar {
+    display: none;
+}
+
+.story-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #dce6f3;
+    min-width: 72px;
+    cursor: pointer;
+}
+
+.story-ring {
+    width: 66px;
+    height: 66px;
+    border-radius: 50%;
+    padding: 3px;
+    background: linear-gradient(45deg, #f5bd51, #ff8c00, #ffd97d);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s;
+}
+
+.story-item:active .story-ring {
+    transform: scale(0.94);
+}
+
+.story-ring img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2.5px solid #061a35;
+}
+
+.story-item span {
+    font-size: 11px;
+    margin-top: 6px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* HERO */
+.hero {
+    min-height: 420px;
+    padding: 45px 5% 30px;
+    background:
+    linear-gradient(90deg,rgba(3,19,41,.95),rgba(3,19,41,.35)),
+    url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1400') center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.tag {
+    color: var(--gold);
+    font-weight: 700;
+    letter-spacing: 1px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: 43px;
+    line-height: 1.12;
+    margin-top: 15px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero h3 {
+    font-size: 20px;
+    margin-top: 12px;
+}
+
+.hero p {
+    color: #e2e9f2;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-top: 14px;
+    max-width: 480px;
+}
+
+.gold-btn {
+    display: inline-block;
+    background: linear-gradient(120deg,#ffda83,#e9a82e);
+    color: #071a32;
+    padding: 15px 24px;
+    border-radius: 12px;
+    font-weight: 800;
+    text-decoration: none;
+    margin-top: 23px;
+    border: none;
+    cursor: pointer;
+    width: fit-content;
+}
+
+/* SECTIONS */
+.section {
+    padding: 35px 5%;
+}
+
+.section-title {
+    font-size: 25px;
+    margin-bottom: 7px;
+}
+
+.section-sub {
+    color: #b7c5d8;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.project-card {
+    background: white;
+    color: var(--navy);
+    border-radius: 19px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px #0005;
+}
+
+.project-image {
+    height: 230px;
+    position: relative;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.sale-tag {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background: #12a66b;
+    color: white;
+    padding: 7px 13px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.project-info {
+    padding: 22px;
+}
+
+.project-info h2 {
+    font-size: 24px;
+}
+
+.project-info p {
+    color: #66758a;
+    font-size: 14px;
+    margin-top: 9px;
+    line-height: 1.6;
+}
+
+.details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 17px;
+}
+
+.detail {
+    background: #edf2f8;
+    padding: 12px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+    color: #142d4c;
+}
+
+.detail b {
+    display: block;
+    margin-top: 5px;
+    font-size: 13px;
+}
+
+.project-info .gold-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-top: 18px;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 14px;
+    margin-top: 18px;
+}
+
+.category {
+    border: 1px solid #45617e;
+    border-radius: 15px;
+    padding: 22px 12px;
+    text-align: center;
+    background: #0b294b;
+}
+
+.category .emoji {
+    font-size: 32px;
+}
+
+.category h3 {
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.category p {
+    color: #bac9dc;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 13px;
+}
+
+.owner {
+    background: linear-gradient(130deg,#102f55,#071a34);
+    border: 1px solid #526987;
+    border-radius: 18px;
+    padding: 26px;
+    text-align: center;
+}
+
+.owner-icon {
+    font-size: 45px;
+    color: var(--gold);
+}
+
+.owner h2 {
+    margin-top: 10px;
+}
+
+.owner p {
+    color: #c5d2e3;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.contact-box {
+    background: linear-gradient(120deg,#f8d17b,#e9a82e);
+    color: #061a35;
+    border-radius: 18px;
+    padding: 26px 20px;
+    text-align: center;
+}
+
+.contact-box h2 {
+    font-size: 24px;
+}
+
+.contact-box p {
+    font-size: 14px;
+    margin-top: 9px;
+}
+
+.contact-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 18px;
+    max-width: 450px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact-buttons a {
+    flex: 1;
+    padding: 14px 8px;
+    background: #071a35;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+footer {
+    padding: 28px 5%;
+    text-align: center;
+    background: #031126;
+    color: #aebdd0;
+    font-size: 13px;
+    line-height: 2;
+}
+
+footer b {
+    color: var(--gold);
+}
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #03152c;
+    border-top: 1px solid #344d69;
+    display: flex;
+    justify-content: space-around;
+    padding: 12px 3px;
+    z-index: 40;
+}
+
+.bottom-nav a {
+    color: #dce6f3;
+    text-decoration: none;
+    font-size: 11px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.bottom-nav span {
+    display: block;
+    font-size: 21px;
+    margin-bottom: 4px;
+}
+
+.bottom-nav a.active {
+    color: var(--gold);
+}
+
+/* POPUP & 3D INSTAGRAM STORY VIEWER */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background: rgba(2, 10, 22, 0.96);
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+    perspective: 1200px;
+}
+
+.modal-overlay.open {
+    display: flex;
+}
+
+.popup-box {
+    background: #0b2342;
+    color: white;
+    width: 100%;
+    max-width: 410px;
+    max-height: 94vh;
+    overflow-y: auto;
+    padding: 18px 20px;
+    border-radius: 16px;
+    border: 1.5px solid var(--gold);
+    position: relative;
+    scrollbar-width: none;
+}
+
+.popup-box::-webkit-scrollbar {
+    display: none;
+}
+
+.popup-box h2 {
+    color: var(--gold);
+    font-size: 20px;
+    margin-bottom: 3px;
+}
+
+.popup-box p {
+    color: #b7c5d8;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.close-btn {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    color: white;
+    background: none;
+    border: none;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.popup-box label {
+    display: block;
+    margin: 8px 0 4px;
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.popup-box input,
+.popup-box select,
+.popup-box textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #3c5675;
+    border-radius: 8px;
+    background: #061a35;
+    color: white;
+    font-size: 13px;
+    outline: none;
+}
+
+.popup-box input:focus,
+.popup-box select:focus {
+    border-color: var(--gold);
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 14px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(120deg,#ffda83,#e9a82e);
+    color: #071a32;
+    font-weight: 800;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* INSTAGRAM 3D PAGE-TURN STORY VIEWER */
+.insta-story-box {
+    width: 100%;
+    max-width: 400px;
+    height: 84vh;
+    max-height: 640px;
+    background: #081c38;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1.5px solid var(--gold);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    user-select: none;
+    touch-action: pan-y;
+    cursor: grab;
+    transform-style: preserve-3d;
+    transition: transform 0.35s cubic-bezier(0.25, 0.8, 0.25, 1), opacity 0.25s ease;
+}
+
+.insta-story-box:active {
+    cursor: grabbing;
+}
+
+.insta-story-box.page-turn-next {
+    transform-origin: left center;
+    transform: rotateY(-85deg) scale(0.95);
+    opacity: 0.2;
+}
+
+.insta-story-box.page-turn-prev {
+    transform-origin: right center;
+    transform: rotateY(85deg) scale(0.95);
+    opacity: 0.2;
+}
+
+/* TOP PROGRESS BARS */
+.story-progress {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    display: flex;
+    gap: 6px;
+    z-index: 20;
+}
+
+.prog-seg {
+    flex: 1;
+    height: 3.5px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+.prog-seg.active {
+    background: var(--gold);
+}
+
+.story-header {
+    position: absolute;
+    top: 22px;
+    left: 14px;
+    right: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 20;
+}
+
+.story-user {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    text-shadow: 0 1px 4px #000;
+}
+
+.story-user img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1.5px solid var(--gold);
+    object-fit: cover;
+}
+
+.story-close-btn {
+    width: 34px;
+    height: 34px;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 22px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.story-main-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.story-footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 35px 16px 18px;
+    background: linear-gradient(transparent, rgba(3, 12, 26, 0.96));
+    text-align: center;
+    z-index: 15;
+}
+
+.story-footer h4 {
+    color: var(--gold);
+    font-size: 16px;
+}
+
+.story-footer p {
+    color: #dbe6f5;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+/* BINA ARROW KE TAP ZONES */
+.tap-left, .tap-right {
+    position: absolute;
+    top: 65px;
+    bottom: 85px;
+    width: 38%;
+    z-index: 18;
+    cursor: pointer;
+}
+
+.tap-left { left: 0; }
+.tap-right { right: 0; }
+
+/* PC FULL SCREEN RESPONSIVE */
+@media(min-width:768px) {
+    body {
+        width: 100%;
+        max-width: 100%;
+        padding-bottom: 0;
+    }
+
+    .hero {
+        min-height: 540px;
+        padding: 80px 8%;
+    }
+
+    .hero h1 {
+        font-size: 62px;
+    }
+
+    .section {
+        padding: 50px 8%;
+    }
+
+    .project-card {
+        display: grid;
+        grid-template-columns: 1.1fr 1fr;
+    }
+
+    .project-image {
+        height: 100%;
+        min-height: 360px;
+    }
+
+    .categories {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .gallery {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .gallery img {
+        height: 220px;
+    }
+
+    .bottom-nav {
+        display: none;
+    }
+}
+/* GOLD BUTTONS (Hero, Project, Owner) */
+.gold-btn,
+.submit-btn {
+    transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
+}
+
+.gold-btn:hover,
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(245, 189, 81, 0.35);
+    filter: brightness(1.05);
+}
+
+/* HEADER & BOTTOM NAV LINKS */
+.user-icon-btn:hover {
+    background: var(--gold);
+    color: var(--navy);
+    transform: scale(1.06);
+}
+
+.menu:hover {
+    color: #ffe08a;
+    transform: scale(1.08);
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.bottom-nav a:hover {
+    color: var(--gold);
+}
+
+/* INSTAGRAM STORIES BAR HOVER */
+.story-item:hover .story-ring {
+    transform: scale(1.07);
+    box-shadow: 0 0 14px rgba(245, 189, 81, 0.45);
+}
+
+.story-item:hover span {
+    color: var(--gold);
+}
+
+/* PROPERTY SERVICE CARDS */
+.category {
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.category:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+}
+
+/* PROJECT CARD & GALLERY IMAGES */
+.project-card {
+    transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.4);
+}
+
+.gallery img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+}
+
+/* CONTACT BOX BUTTONS */
+.contact-buttons a {
+    transition: background 0.22s ease, transform 0.22s ease;
+}
+
+.contact-buttons a:hover {
+    background: #0d2f5c;
+    transform: translateY(-2px);
+}
+
+/* POPUP & STORY CLOSE BUTTONS */
+.close-btn:hover,
+.story-close-btn:hover {
+    color: var(--gold);
+    transform: scale(1.12);
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+/* USER POPUP OPEN ANIMATION */
+@keyframes popupReveal {
+    0% {
+        opacity: 0;
+        transform: translateY(24px) scale(0.94);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.modal-overlay {
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
+}
+
+.modal-overlay.open {
+    display: flex;
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.modal-overlay.open .popup-box {
+    animation: popupReveal 0.32s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.popup-box {
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.65);
+}
+</style>
+                                </head>
+<body>
+
+<header>
+    <div class="logo">
+        <div class="logo-icon">ℛ</div>
+        <div>
+            <h2><span>Rayan</span> Realtors</h2>
+            <small>Your Land • Our Priority</small>
+        </div>
+    </div>
+
+    <div class="header-right">
+        <button onclick="openPopup()" class="user-icon-btn" title="User Registration">
+            <i class="fas fa-user"></i>
+        </button>
+        <div class="menu">☰</div>
+    </div>
+</header>
+
+<!-- INSTAGRAM STYLE STORIES BAR -->
+<div class="stories-bar">
+    <div onclick="openStory(0)" class="story-item">
+        <div class="story-ring">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=300" alt="Nissa SEZ">
+        </div>
+        <span>Nissa SEZ</span>
+    </div>
+
+    <div onclick="openStory(1)" class="story-item">
+        <div class="story-ring">
+            <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=300" alt="Open Plots">
+        </div>
+        <span>Open Plots</span>
+    </div>
+
+    <div onclick="openStory(2)" class="story-item">
+        <div class="story-ring">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=300" alt="Farm Land">
+        </div>
+        <span>Farm Land</span>
+    </div>
+
+    <div onclick="openStory(3)" class="story-item">
+        <div class="story-ring">
+            <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=300" alt="Site Visit">
+        </div>
+        <span>Site Visit</span>
+    </div>
+
+    <div onclick="openStory(4)" class="story-item">
+        <div class="story-ring">
+            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=300" alt="Commercial">
+        </div>
+        <span>Commercial</span>
+    </div>
+</div>
+
+<section class="hero" id="home">
+    <div class="tag">YOUR PROPERTY PARTNER</div>
+
+    <h1>Find Your<br><span>Dream Plot</span></h1>
+
+    <h3>Nissa SEZ Town</h3>
+
+    <p>
+        Explore land opportunities with Rayan Realtors.
+        Your journey towards the right property starts here.
+    </p>
+
+    <a class="gold-btn" href="#project">Explore Project →</a>
+</section>
+
+<section class="section" id="project">
+    <h2 class="section-title">Featured Project</h2>
+    <p class="section-sub">Discover Nissa SEZ Town</p>
+
+    <div class="project-card">
+        <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900" alt="Land project">
+            <div class="sale-tag">PROJECT ENQUIRY</div>
+        </div>
+
+        <div class="project-info">
+            <h2>Nissa SEZ Town</h2>
+            <p>
+                Explore project information, available plot options
+                and site visit details by contacting our team.
+            </p>
+
+            <div class="details">
+                <div class="detail">
+                    📍 Location
+                    <b>Enquire Now</b>
+                </div>
+
+                <div class="detail">
+                    📐 Plot Sizes
+                    <b>Ask for Details</b>
+                </div>
+
+                <div class="detail">
+                    💰 Pricing
+                    <b>On Enquiry</b>
+                </div>
+
+                <div class="detail">
+                    🏢 Project
+                    <b>Nissa SEZ Town</b>
+                </div>
+            </div>
+
+            <a class="gold-btn"
+               href="https://wa.me/919849412764?text=Hello%20Rayan%20Realtors%2C%20I%20want%20details%20about%20Nissa%20SEZ%20Town.">
+               Enquire About Project →
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2 class="section-title">Our Property Services</h2>
+    <p class="section-sub">Find the right land for your plans</p>
+
+    <div class="categories">
+        <div class="category">
+            <div class="emoji">🏡</div>
+            <h3>Residential Plots</h3>
+            <p>Explore residential land</p>
+        </div>
+
+        <div class="category">
+            <div class="emoji">🏢</div>
+            <h3>Commercial Plots</h3>
+            <p>Business land enquiries</p>
+        </div>
+
+        <div class="category">
+            <div class="emoji">🌾</div>
+            <h3>Agriculture Land</h3>
+            <p>Explore agricultural land</p>
+        </div>
+
+        <div class="category">
+            <div class="emoji">📍</div>
+            <h3>Site Visit</h3>
+            <p>Request a project visit</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2 class="section-title">Project Gallery</h2>
+    <p class="section-sub">Explore land and development views</p>
+
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600" alt="Land view">
+        <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=600" alt="Open landscape">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600" alt="Green landscape">
+        <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=600" alt="Nature view">
+    </div>
+</section>
+
+<section class="section">
+    <div class="owner">
+        <div class="owner-icon">♛</div>
+        <h2>Meet The Owner</h2>
+        <p>Rayan Realtors</p>
+        <h2>Mohd Iqbal</h2>
+        <p>Project: Nissa SEZ Town</p>
+
+        <a class="gold-btn" href="tel:+919849412764">
+            ☎ Contact Owner
+        </a>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <div class="contact-box">
+        <h2>Let's Find Your Perfect Plot</h2>
+        <p>Connect with Rayan Realtors for project details and enquiries.</p>
+
+        <div class="contact-buttons">
+            <a href="tel:+919849412764">☎ Call Now</a>
+            <a href="https://wa.me/919849412764?text=Hello%2C%20I%20want%20details%20about%20Nissa%20SEZ%20Town.">
+                WhatsApp
+            </a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <b>Rayan Realtors</b><br>
+    Your Land • Our Priority<br>
+    Project: Nissa SEZ Town<br>
+    Owner: Mohd Iqbal<br>
+    +91 98494 12764<br>
+    © 2026 Rayan Realtors. All Rights Reserved.
+</footer>
+
+<nav class="bottom-nav" id="bottomNav">
+    <a class="active" href="#home">
+        <span>⌂</span>Home
+    </a>
+    <a href="#project">
+        <span>⌕</span>Projects
+    </a>
+    <a href="#contact">
+        <span>♡</span>Enquiry
+    </a>
+    <a onclick="openPopup()">
+        <span><i class="fas fa-user" style="font-size:18px;"></i></span>Register
+    </a>
+</nav>
+
+<!-- USER REGISTRATION POPUP -->
+<div id="user-popup" class="modal-overlay" onclick="if(event.target===this) closePopup()">
+    <div class="popup-box">
+        <button type="button" onclick="closePopup()" class="close-btn">×</button>
+        <h2>User Registration</h2>
+        <p>Register with Rayan Realtors for plot updates</p>
+
+        <form onsubmit="event.preventDefault(); alert('Thank you! Your details have been submitted.'); closePopup();">
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter 10-digit mobile number" maxlength="10" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter email (optional)">
+
+            <label>City / Area</label>
+            <input type="text" placeholder="Enter your city">
+
+            <label>Interested Property</label>
+            <select>
+                <option>Residential Plot</option>
+                <option>Commercial Plot</option>
+                <option>Agriculture Land</option>
+            </select>
+
+            <label>Budget Range</label>
+            <select>
+                <option>Select Budget</option>
+                <option>Below ₹10 Lakhs</option>
+                <option>₹10 – 25 Lakhs</option>
+                <option>₹25 – 50 Lakhs</option>
+                <option>₹50 Lakhs – 1 Crore</option>
+                <option>Above ₹1 Crore</option>
+            </select>
+
+            <label>Requirements / Notes</label>
+            <textarea rows="2" placeholder="Plot size or site visit date..."></textarea>
+
+            <button type="submit" class="submit-btn">SUBMIT DETAILS</button>
+        </form>
+    </div>
+</div>
+
+<!-- INSTAGRAM 3D PAGE-TURN STORY VIEWER -->
+<div id="story-modal" class="modal-overlay" onclick="if(event.target===this) closeStory()">
+    <div class="insta-story-box" id="storyBox">
+        <div class="story-progress" id="storyProgress"></div>
+
+        <div class="story-header">
+            <div class="story-user">
+                <img id="storyThumb" src="" alt="">
+                <span id="storyTitle">Nissa SEZ</span>
+            </div>
+            <button type="button" onclick="closeStory()" class="story-close-btn">×</button>
+        </div>
+
+        <div class="tap-left" onclick="prevSlide()"></div>
+        <div class="tap-right" onclick="nextSlide()"></div>
+
+        <img id="storyMainImg" class="story-main-img" src="" alt="Story">
+
+        <div class="story-footer">
+            <h4 id="storyHeading">Nissa SEZ Town</h4>
+            <p id="storyDesc">Tap or swipe to turn page</p>
+        </div>
+    </div>
+</div>
+
+<script>
+// POPUP FUNCTIONS
+function openPopup() {
+    const popup = document.getElementById('user-popup');
+    const bottomNav = document.getElementById('bottomNav');
+    if (popup) popup.classList.add('open');
+    if (bottomNav) bottomNav.style.display = 'none';
+}
+
+function closePopup() {
+    const popup = document.getElementById('user-popup');
+    const bottomNav = document.getElementById('bottomNav');
+    if (popup) popup.classList.remove('open');
+    if (bottomNav && window.innerWidth < 768) {
+        bottomNav.style.display = 'flex';
+    }
+}
+
+// HAR STORY ID ME APNI 2 PICS (SLIDES)
+const storyGroups = [
+    {
+        title: "Nissa SEZ",
+        thumb: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=300",
+        slides: [
+            {
+                img: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900",
+                heading: "Nissa SEZ Town — Main Entrance",
+                desc: "Approved layout with wide blacktop roads"
+            },
+            {
+                img: "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=900",
+                heading: "Nissa SEZ Town — Prime Location",
+                desc: "Clear title plots ready for immediate registration"
+            }
+        ]
+    },
+    {
+        title: "Open Plots",
+        thumb: "https://images.unsplash.com/photo-1472396961693-142e6e269027?w=300",
+        slides: [
+            {
+                img: "https://images.unsplash.com/photo-1472396961693-142e6e269027?w=900",
+                heading: "Residential Open Plots",
+                desc: "150, 200 & 300 Sq. Yards plot options available"
+            },
+            {
+                img: "https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=900",
+                heading: "Gated Community Lifestyle",
+                desc: "Electricity, water & avenue plantation completed"
+            }
+        ]
+    },
+    {
+        title: "Farm Land",
+        thumb: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=300",
+        slides: [
+            {
+                img: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=900",
+                heading: "Green Agriculture & Farm Land",
+                desc: "Fertile land with rich water source"
+            },
+            {
+                img: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900",
+                heading: "Weekend Farmhouse Plots",
+                desc: "Peaceful greenery & high future appreciation"
+            }
+        ]
+    },
+    {
+        title: "Site Visit",
+        thumb: "https://images.unsplash.com/photo-1511497584788-876760111969?w=300",
+        slides: [
+            {
+                img: "https://images.unsplash.com/photo-1511497584788-876760111969?w=900",
+                heading: "Free Site Visit Available",
+                desc: "Book your family site visit this weekend"
+            },
+            {
+                img: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=900",
+                heading: "Direct Owner Dealing",
+                desc: "Contact Mohd Iqbal: +91 98494 12764"
+            }
+        ]
+    },
+    {
+        title: "Commercial",
+        thumb: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=300",
+        slides: [
+            {
+                img: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=900",
+                heading: "Commercial Highway Plots",
+                desc: "Ideal for shops, offices & commercial complexes"
+            },
+            {
+                img: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=900",
+                heading: "High Return Investment Zone",
+                desc: "Near SEZ corridor with rapid development"
+            }
+        ]
+    }
+];
+
+let currentGroup = 0;
+let currentSlide = 0;
+let isTurning = false;
+const storyBox = document.getElementById('storyBox');
+
+function openStory(groupIndex) {
+    currentGroup = groupIndex;
+    currentSlide = 0;
+    renderStory();
+    const storyModal = document.getElementById('story-modal');
+    const bottomNav = document.getElementById('bottomNav');
+    if (storyModal) storyModal.classList.add('open');
+    if (bottomNav) bottomNav.style.display = 'none';
+}
+
+function closeStory() {
+    const storyModal = document.getElementById('story-modal');
+    const bottomNav = document.getElementById('bottomNav');
+    if (storyModal) storyModal.classList.remove('open');
+    if (bottomNav && window.innerWidth < 768) {
+        bottomNav.style.display = 'flex';
+    }
+}
+
+function renderStory() {
+    const group = storyGroups[currentGroup];
+    const slide = group.slides[currentSlide];
+
+    document.getElementById('storyThumb').src = group.thumb;
+    document.getElementById('storyTitle').innerText = group.title;
+    document.getElementById('storyMainImg').src = slide.img;
+    document.getElementById('storyHeading').innerText = slide.heading;
+    document.getElementById('storyDesc').innerText = slide.desc;
+
+    const prog = document.getElementById('storyProgress');
+    prog.innerHTML = group.slides.map((_, i) =>
+        `<div class="prog-seg ${i <= currentSlide ? 'active' : ''}"></div>`
+    ).join('');
+}
+
+function turnToGroup(newGroupIndex, newSlideIndex, direction) {
+    if (isTurning) return;
+    isTurning = true;
+
+    const turnClass = direction === 'next' ? 'page-turn-next' : 'page-turn-prev';
+    storyBox.classList.add(turnClass);
+
+    setTimeout(() => {
+        currentGroup = newGroupIndex;
+        currentSlide = newSlideIndex;
+        renderStory();
+        storyBox.classList.remove(turnClass);
+        isTurning = false;
+    }, 240);
+}
+
+function nextSlide() {
+    const group = storyGroups[currentGroup];
+    if (currentSlide < group.slides.length - 1) {
+        currentSlide++;
+        renderStory();
+    } else {
+        const nextGrp = (currentGroup + 1) % storyGroups.length;
+        turnToGroup(nextGrp, 0, 'next');
+    }
+}
+
+function prevSlide() {
+    if (currentSlide > 0) {
+        currentSlide--;
+        renderStory();
+    } else {
+        const prevGrp = (currentGroup - 1 + storyGroups.length) % storyGroups.length;
+        const lastSlideOfPrev = storyGroups[prevGrp].slides.length - 1;
+        turnToGroup(prevGrp, lastSlideOfPrev, 'prev');
+    }
+}
+
+// MOBILE TOUCH SWIPE (SLIDE)
+let touchStartX = 0;
+
+if (storyBox) {
+    storyBox.addEventListener('touchstart', e => {
+        touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+
+    storyBox.addEventListener('touchend', e => {
+        const touchEndX = e.changedTouches[0].screenX;
+        const diff = touchStartX - touchEndX;
+        if (diff > 40) {
+            const nextGrp = (currentGroup + 1) % storyGroups.length;
+            turnToGroup(nextGrp, 0, 'next');
+        } else if (diff < -40) {
+            const prevGrp = (currentGroup - 1 + storyGroups.length) % storyGroups.length;
+            turnToGroup(prevGrp, 0, 'prev');
+        }
+    }, { passive: true });
+
+    // PC MOUSE DRAG (SLIDE)
+    let mouseStartX = 0;
+    let isDragging = false;
+
+    storyBox.addEventListener('mousedown', e => {
+        if (e.target.closest('button')) return;
+        isDragging = true;
+        mouseStartX = e.clientX;
+    });
+
+    window.addEventListener('mouseup', e => {
+        if (!isDragging) return;
+        isDragging = false;
+        const diff = mouseStartX - e.clientX;
+        if (diff > 45) {
+            const nextGrp = (currentGroup + 1) % storyGroups.length;
+            turnToGroup(nextGrp, 0, 'next');
+        } else if (diff < -45) {
+            const prevGrp = (currentGroup - 1 + storyGroups.length) % storyGroups.length;
+            turnToGroup(prevGrp, 0, 'prev');
+        }
+    });
+}
+
+// KEYBOARD LEFT/RIGHT & ESC SUPPORT
+document.addEventListener('keydown', e => {
+    const storyModal = document.getElementById('story-modal');
+    const userPopup = document.getElementById('user-popup');
+
+    if (storyModal && storyModal.classList.contains('open')) {
+        if (e.key === 'ArrowRight') nextSlide();
+        if (e.key === 'ArrowLeft') prevSlide();
+        if (e.key === 'Escape') closeStory();
+    }
+
+    if (userPopup && userPopup.classList.contains('open') && e.key === 'Escape') {
+        closePopup();
+    }
+});
+
+// SCREEN RESIZE HANDLER FOR BOTTOM NAV
+window.addEventListener('resize', () => {
+    const bottomNav = document.getElementById('bottomNav');
+    const storyModal = document.getElementById('story-modal');
+    const userPopup = document.getElementById('user-popup');
+    const isModalOpen = (storyModal && storyModal.classList.contains('open')) ||
+                        (userPopup && userPopup.classList.contains('open'));
+
+    if (!bottomNav) return;
+    if (window.innerWidth >= 768 || isModalOpen) {
+        bottomNav.style.display = 'none';
+    } else {
+        bottomNav.style.display = 'flex';
+    }
+});
+</script>
+
+</body>
+</html>
